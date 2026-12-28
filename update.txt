@@ -1,9 +1,6 @@
-version=3.6.3
-file=saenggibu-check-3.6.3.zip
-size=13913741
-sha256=aa10a9d13fcca7f3245f9ba6cced213abe3a01287d0d16b8bdd2c9105e2d8d2a
-note=학급 담임의 자율·자치, 진로, 행동특성 목록 엑셀도 읽습니다.
-note=그 파일을 받는 나이스 메뉴를 첫 화면과 안내에 넣었습니다.
-note=목록과 창의적 체험활동 파일을 함께 넣어도 한 번만 셉니다.
-note=한글로 쓴 어학시험(한어수평고시, 델프, 델레 등)을 더 찾습니다.
-note=‘토플러’, 녹음 방식 ‘DSD’를 시험으로 잘못 보던 것을 고쳤습니다.
+version=3.6.4
+file=saenggibu-check-3.6.4.zip
+size=13915971
+sha256=88bced77cdb156f47796148c002964dfe76c6dda75e7baec3911657b7c726de6
+note=원본 엑셀 모양으로 인쇄할 때 표의 오른쪽이 잘리던 것을 고쳤습니다.
+note=표가 종이보다 넓으면 갈라지지 않게 한 쪽 너비로 줄입니다.
